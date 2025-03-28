@@ -2,7 +2,7 @@
 The following software should be installed before attempting to build the `gold-trust-cost-basis` app:
 
 * [Git](https://git-scm.com/downloads)
-* A build of OpenJDK 17 or higher, such as [Amazon Corretto 17](https://aws.amazon.com/corretto/)
+* A build of OpenJDK 17 or higher, such as [Eclipse Temurin 17](https://adoptium.net/temurin/releases/?version=17) or [Amazon Corretto 17](https://aws.amazon.com/corretto/)
 * [LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) (24.8.x is recommended)
 * [Apache Maven](https://maven.apache.org/)
 
